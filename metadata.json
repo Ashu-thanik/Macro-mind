@@ -1,0 +1,5 @@
+{
+  "name": "Macro Mind",
+  "description": "Smart Nutrition. Personalized for You. AI-first meal suggestions and effortless logging.",
+  "requestFramePermissions": ["camera"]
+}

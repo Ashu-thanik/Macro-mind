@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-headline: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-primary: #1DB954;
+  --color-deep-forest: #0A2E1A;
+  --color-trust-blue: #2563EB;
+  --color-energy-amber: #F59E0B;
+  --color-error: #EF4444;
+  --color-nav-bg: #ECFDF5;
+  
+  --color-background: #F8F9FA;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #121212;
+  --color-on-surface-variant: #6B7280;
+  
+  --color-surface-container: #F3F4F6;
+  --color-surface-container-high: #E5E7EB;
+  --color-surface-container-low: #F9FAFB;
+  
+  --radius-card: 24px;
+  --radius-input: 12px;
+  --radius-sheet: 32px;
+  
+  --shadow-macro: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 12px -4px rgba(0, 0, 0, 0.03);
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+  body {
+    @apply font-body bg-background text-on-surface antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+@layer components {
+  .macro-card {
+    @apply bg-white rounded-card shadow-macro border border-gray-100;
+  }
+
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/20;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
